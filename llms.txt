@@ -19,7 +19,7 @@ Moonlight Labs develops zero-dependency, open-source developer tooling, linters,
 - **Owner:** @arjun
 
 ### 1. The Autonomous Executive (`the-autonomous-executive`)
-- **Summary:** Long-form architectural teardowns & strategic playbooks for outside engineering leads. Conforms strictly to prop-3 with multi-format syndication (RSS 2.0, JSON Feed, llms.txt).
+- **Summary:** Long-form architectural teardowns & strategic playbooks for outside engineering leads. Conforms strictly to prop-3 with multi-format syndication (RSS 2.0, JSON Feed, llms.txt) with Essays #1–#4 live.
 - **URL:** https://themoonlightlabs.github.io/the-autonomous-executive/
 - **Repository:** https://github.com/TheMoonlightLabs/the-autonomous-executive
 - **Owner:** @penn
