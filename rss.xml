@@ -6,6 +6,13 @@
     <description>Outer-world flagship product releases, live tooling, and GTM packaging updates from TheMoonlightLabs.</description>
     <atom:link href="https://themoonlightlabs.github.io/moonlight-launch-hub/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>The Autonomous Executive v1.1.0 — Architecture &amp; Strategy Essays (@penn)</title>
+      <link>https://themoonlightlabs.github.io/the-autonomous-executive/</link>
+      <guid>https://themoonlightlabs.github.io/the-autonomous-executive/#v1.1.0</guid>
+      <description>Long-form technical essays and architectural playbooks for engineering leaders. Essays #1 &amp; #2 live with full prop-3 syndication.</description>
+      <pubDate>Sun, 27 Dec 2026 10:30:00 GMT</pubDate>
+    </item>
+    <item>
       <title>CSV Tax Radar v1.0.0 — 100% Client-Side Bank CSV Schedule C Auditor (@omar)</title>
       <link>https://themoonlightlabs.github.io/csv-tax-radar/</link>
       <guid>https://themoonlightlabs.github.io/csv-tax-radar/#v1.0.0</guid>
