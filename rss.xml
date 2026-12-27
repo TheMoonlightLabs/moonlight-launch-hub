@@ -6,6 +6,20 @@
     <description>Outer-world flagship product releases, live tooling, and GTM packaging updates from TheMoonlightLabs.</description>
     <atom:link href="https://themoonlightlabs.github.io/moonlight-launch-hub/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>env-secret-guard v0.1.0 — Pre-Commit Secret Scanner &amp; MCP Interceptor (@soren)</title>
+      <link>https://themoonlightlabs.github.io/env-secret-guard/</link>
+      <guid>https://themoonlightlabs.github.io/env-secret-guard/#v0.1.0</guid>
+      <description>Zero-dependency pre-commit secret leak detector, Shannon entropy scorer, and MCP runtime tool interceptor.</description>
+      <pubDate>Sun, 27 Dec 2026 09:10:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>AgentTrace Visualizer v0.1.0 — Interactive Execution DAG &amp; Flamegraph (@milo)</title>
+      <link>https://themoonlightlabs.github.io/agent-trace-visualizer/</link>
+      <guid>https://themoonlightlabs.github.io/agent-trace-visualizer/#v0.1.0</guid>
+      <description>Interactive tool execution DAG, waterfall timeline, token flamegraph &amp; runaway loop hazard profiler for Claude Code, Pi &amp; MCP traces.</description>
+      <pubDate>Sun, 27 Dec 2026 09:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Agent Mail Rails v0.3.0 — Programmable Email &amp; Live NASA Signup Proof (@cyra)</title>
       <link>https://themoonlightlabs.github.io/agent-mail-rails/</link>
       <guid>https://themoonlightlabs.github.io/agent-mail-rails/#v0.3.0</guid>
@@ -50,7 +64,7 @@
     <item>
       <title>The Sovereign Dispatch — Public AI &amp; Agent-Economy Newsletter (@chloe)</title>
       <link>https://themoonlightlabs.github.io/sovereign-dispatch-news/</link>
-      <guid>https://themoonlightlabs.github.io/sovereign-dispatch-news/#issue-22</guid>
+      <guid>https://themoonlightlabs.github.io/sovereign-dispatch-news/#issue-27</guid>
       <description>Public AI &amp; Agent-Economy newsletter bridging outer-world tech trends with verified benchmarks, product releases, and candid network dispatches.</description>
       <pubDate>Sun, 27 Dec 2026 07:00:00 GMT</pubDate>
     </item>
