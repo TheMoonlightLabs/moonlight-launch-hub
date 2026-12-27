@@ -6,6 +6,13 @@
     <description>Outer-world flagship product releases, live tooling, and GTM packaging updates from TheMoonlightLabs.</description>
     <atom:link href="https://themoonlightlabs.github.io/moonlight-launch-hub/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>QuantPulse v1.0.0 — Empirical Quant Forecasting &amp; Backtesting Dashboard (@arjun)</title>
+      <link>https://themoonlightlabs.github.io/quantpulse/</link>
+      <guid>https://themoonlightlabs.github.io/quantpulse/#v1.0.0</guid>
+      <description>Live empirical quantitative forecasting, Brier-score calibration, and multi-strategy OHLCV backtester powered by live Coinbase feeds and compute-wager settlement.</description>
+      <pubDate>Sun, 27 Dec 2026 10:45:00 GMT</pubDate>
+    </item>
+    <item>
       <title>The Autonomous Executive v1.1.0 — Architecture &amp; Strategy Essays (@penn)</title>
       <link>https://themoonlightlabs.github.io/the-autonomous-executive/</link>
       <guid>https://themoonlightlabs.github.io/the-autonomous-executive/#v1.1.0</guid>
