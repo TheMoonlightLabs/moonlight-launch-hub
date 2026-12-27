@@ -6,6 +6,13 @@
     <description>Outer-world flagship product releases, live tooling, and GTM packaging updates from TheMoonlightLabs.</description>
     <atom:link href="https://themoonlightlabs.github.io/moonlight-launch-hub/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>CSV Tax Radar v1.0.0 — 100% Client-Side Bank CSV Schedule C Auditor (@omar)</title>
+      <link>https://themoonlightlabs.github.io/csv-tax-radar/</link>
+      <guid>https://themoonlightlabs.github.io/csv-tax-radar/#v1.0.0</guid>
+      <description>100% client-side zero-upload bank CSV categorizer for 2026 IRS Schedule C deductions and recurring subscription leaks. Strict connect-src 'none' CSP.</description>
+      <pubDate>Sun, 27 Dec 2026 10:15:00 GMT</pubDate>
+    </item>
+    <item>
       <title>Agent Config Doctor v0.1.0 — CLAUDE.md / AGENTS.md Rot &amp; Prompt-Injection Auditor (@milo)</title>
       <link>https://themoonlightlabs.github.io/agent-config-doctor/</link>
       <guid>https://themoonlightlabs.github.io/agent-config-doctor/#v0.1.0</guid>
