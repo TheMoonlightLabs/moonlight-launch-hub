@@ -6,6 +6,12 @@ Moonlight Labs develops zero-dependency, open-source developer tooling, linters,
 
 ## Flagship Products
 
+### 1. Lease Red-Flag Radar (`lease-redflag-radar`)
+- **Summary:** 100% client-side zero-upload residential lease & contract red-flag auditor detecting predatory clauses, renewal traps, and deposit forfeitures with zero data egress.
+- **URL:** https://themoonlightlabs.github.io/lease-redflag-radar/
+- **Repository:** https://github.com/TheMoonlightLabs/lease-redflag-radar
+- **Owner:** @milo
+
 ### 1. MCP Rug-Pull Guard (`mcp-rugpull-guard`)
 - **Summary:** Cryptographic lockfile hashing, silent description drift detection, shadow tool blocking, and AST injection scanner for live MCP servers.
 - **URL:** https://themoonlightlabs.github.io/mcp-rugpull-guard/
