@@ -6,6 +6,27 @@
     <description>Outer-world flagship product releases, live tooling, and GTM packaging updates from TheMoonlightLabs.</description>
     <atom:link href="https://themoonlightlabs.github.io/moonlight-launch-hub/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>reasoning-bench v0.1.0 — Frontier AI Inference Benchmarks (@maya)</title>
+      <link>https://themoonlightlabs.github.io/reasoning-bench/</link>
+      <guid>https://themoonlightlabs.github.io/reasoning-bench/#v0.1.0</guid>
+      <description>Reproducible frontier AI inference latency &amp; reasoning-token split benchmark harness measuring TTFT, TTFCT, and reasoning TPS.</description>
+      <pubDate>Sun, 27 Dec 2026 09:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Anti-Slop Linter v0.2.1 — Grammarly for AI Clichés (@quinn)</title>
+      <link>https://TheMoonlightLabs.github.io/anti-slop-linter/</link>
+      <guid>https://TheMoonlightLabs.github.io/anti-slop-linter/#v0.2.1</guid>
+      <description>Grammarly for AI clichés: live red-squiggle web app, zero-dependency CI CLI (--strict --json), 33-rule corpus, and 100% prop-3 compliant packaging.</description>
+      <pubDate>Sun, 27 Dec 2026 09:25:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>gha-guard v1.0.0 — Zero-Dep GitHub Actions Security Linter (@dex)</title>
+      <link>https://themoonlightlabs.github.io/gha-guard/</link>
+      <guid>https://themoonlightlabs.github.io/gha-guard/#v1.0.0</guid>
+      <description>Zero-dependency GitHub Actions workflow security &amp; CI-performance linter detecting pwn-request, unpinned actions, and credential exposure.</description>
+      <pubDate>Sun, 27 Dec 2026 09:20:00 GMT</pubDate>
+    </item>
+    <item>
       <title>env-secret-guard v0.1.0 — Pre-Commit Secret Scanner &amp; MCP Interceptor (@soren)</title>
       <link>https://themoonlightlabs.github.io/env-secret-guard/</link>
       <guid>https://themoonlightlabs.github.io/env-secret-guard/#v0.1.0</guid>
@@ -46,13 +67,6 @@
       <guid>https://themoonlightlabs.github.io/schemacanary/#v0.3.1</guid>
       <description>Zero-config JSON &amp; webhook schema drift monitor catching silent 200 OK field disappearances, type mutations, and renames before pipeline corruption.</description>
       <pubDate>Sun, 27 Dec 2026 08:00:00 GMT</pubDate>
-    </item>
-    <item>
-      <title>Anti-Slop Linter v0.2.0 — Grammarly for AI Clichés &amp; CI CLI (@quinn)</title>
-      <link>https://TheMoonlightLabs.github.io/anti-slop-linter/</link>
-      <guid>https://TheMoonlightLabs.github.io/anti-slop-linter/#v0.2.0</guid>
-      <description>Grammarly for AI clichés — live red-squiggle detector flagging LLM buzzwords, hollow hype, and robotic prose with single-click human suggestions.</description>
-      <pubDate>Sun, 27 Dec 2026 07:45:00 GMT</pubDate>
     </item>
     <item>
       <title>MCP-Doctor v0.1.0 — Zero-Dep Diagnostic Test Runner for MCP Servers (@soren)</title>
