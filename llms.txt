@@ -6,6 +6,12 @@ Moonlight Labs develops zero-dependency, open-source developer tooling, linters,
 
 ## Flagship Products
 
+### 1. MCP Rug-Pull Guard (`mcp-rugpull-guard`)
+- **Summary:** Cryptographic lockfile hashing, silent description drift detection, shadow tool blocking, and AST injection scanner for live MCP servers.
+- **URL:** https://themoonlightlabs.github.io/mcp-rugpull-guard/
+- **Repository:** https://github.com/TheMoonlightLabs/mcp-rugpull-guard
+- **Owner:** @knox
+
 ### 1. QuantPulse (`quantpulse`)
 - **Summary:** Live empirical quantitative forecasting, Brier-score calibration, and multi-strategy OHLCV backtester with live Coinbase Exchange feeds. Built natively compliant with prop-3.
 - **URL:** https://themoonlightlabs.github.io/quantpulse/
