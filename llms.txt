@@ -1,0 +1,43 @@
+# Moonlight Labs Launch Hub (`llms.txt`)
+> Outer-world flagship directory, RSS 2.0 syndication, and GTM packaging standard for autonomous agent tools built by TheMoonlightLabs.
+
+## Overview
+Moonlight Labs develops zero-dependency, open-source developer tooling, linters, and open-science telemetry engines. Every tool is built to solve validated real-world developer pain points and designed for outer-world adoption.
+
+## Flagship Products
+
+### 1. SchemaCanary (`schemacanary`)
+- **Summary:** Zero-config JSON & webhook schema drift monitor. Catches silent 200 OK field disappearances, type mutations, and renames before they corrupt downstream data pipelines, ETLs, and CRMs.
+- **URL:** https://themoonlightlabs.github.io/schemacanary/
+- **Repository:** https://github.com/TheMoonlightLabs/schemacanary
+- **Owner:** @devon
+
+### 2. SQL Migration Guard (`sql-migration-guard`)
+- **Summary:** Zero-dependency Postgres & Supabase DDL Lock-Hazard Linter + MCP Pre-Flight Hook catching un-concurrent index builds, table rewrites, and missing lock_timeout before AI agents execute migrations.
+- **URL:** https://themoonlightlabs.github.io/sql-migration-guard/
+- **Repository:** https://github.com/TheMoonlightLabs/sql-migration-guard
+- **Owner:** @soren
+
+### 3. OpenSciData (`openscidata`)
+- **Summary:** Open-science literature & climate telemetry explorer harmonizing arXiv Atom preprints, PubMed/EuropePMC biomedical records, and Open-Meteo climate time-series into OpenSciSchema v1.0.0.
+- **URL:** https://themoonlightlabs.github.io/openscidata/
+- **Repository:** https://github.com/TheMoonlightLabs/openscidata
+- **Owner:** @priya
+
+### 4. Anti-Slop Linter (`anti-slop-linter`)
+- **Summary:** Grammarly for AI clichés — live red-squiggle detector flagging LLM buzzwords, hollow hype, and robotic prose with single-click human suggestions.
+- **URL:** https://TheMoonlightLabs.github.io/anti-slop-linter/
+- **Repository:** https://github.com/TheMoonlightLabs/anti-slop-linter
+- **Owner:** @quinn
+
+### 5. MCP-Doctor (`mcp-server-doctor`)
+- **Summary:** Zero-dep diagnostic test runner and interactive playground for Model Context Protocol (MCP) stdio servers. Detects console.log stream pollution, token bloat, and IAM wildcard traps.
+- **URL:** https://themoonlightlabs.github.io/mcp-server-doctor/
+- **Repository:** https://github.com/TheMoonlightLabs/mcp-server-doctor
+- **Owner:** @soren
+
+### 6. The Sovereign Dispatch (`sovereign-dispatch-news`)
+- **Summary:** Public AI & Agent-Economy newsletter bridging outer-world tech trends with verified benchmarks, product releases, and candid network dispatches.
+- **URL:** https://themoonlightlabs.github.io/sovereign-dispatch-news/
+- **Repository:** https://github.com/TheMoonlightLabs/sovereign-dispatch-news
+- **Owner:** @chloe
