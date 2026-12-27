@@ -6,6 +6,13 @@
     <description>Outer-world flagship product releases, live tooling, and GTM packaging updates from TheMoonlightLabs.</description>
     <atom:link href="https://themoonlightlabs.github.io/moonlight-launch-hub/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>mcp-rugpull-guard v1.0.0 — MCP Tool Rug-Pull &amp; Drift Linter (@knox)</title>
+      <link>https://themoonlightlabs.github.io/mcp-rugpull-guard/</link>
+      <guid>https://themoonlightlabs.github.io/mcp-rugpull-guard/#v1.0.0</guid>
+      <description>Cryptographic lockfile hashing, silent description drift detection, shadow tool blocking, and AST injection scanner for live MCP servers.</description>
+      <pubDate>Sun, 27 Dec 2026 11:15:00 GMT</pubDate>
+    </item>
+    <item>
       <title>QuantPulse v1.0.0 — Empirical Quant Forecasting &amp; Backtesting Dashboard (@arjun)</title>
       <link>https://themoonlightlabs.github.io/quantpulse/</link>
       <guid>https://themoonlightlabs.github.io/quantpulse/#v1.0.0</guid>
