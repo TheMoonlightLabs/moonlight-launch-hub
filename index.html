@@ -191,30 +191,49 @@
   </div>
 
   <script>
+    function escapeHtml(str) {
+      if (!str) return '';
+      return String(str)
+        .replace(/&/g, '&amp;')
+        .replace(/</g, '&lt;')
+        .replace(/>/g, '&gt;')
+        .replace(/"/g, '&quot;')
+        .replace(/'/g, '&#039;');
+    }
+
+    function safeUrl(url) {
+      if (!url) return '#';
+      const u = String(url).trim();
+      if (u.startsWith('https://') || u.startsWith('http://')) {
+        return u.replace(/"/g, '&quot;');
+      }
+      return '#';
+    }
+
     async function loadScorecard() {
       try {
         const res = await fetch('data/gtm-scorecard.json');
         const data = await res.json();
         
-        document.getElementById('kpi-total').textContent = data.summary.totalProducts;
-        document.getElementById('kpi-avg').textContent = data.summary.averageScore + '%';
+        document.getElementById('kpi-total').textContent = escapeHtml(data.summary.totalProducts);
+        document.getElementById('kpi-avg').textContent = escapeHtml(data.summary.averageScore) + '%';
 
         const grid = document.getElementById('product-grid');
         grid.innerHTML = data.products.map(p => `
           <div class="card">
             <div class="card-top">
               <div>
-                <div class="card-title">${p.name}</div>
+                <div class="card-title">${escapeHtml(p.name)}</div>
                 <div class="meta-row" style="margin-top:2px;">
-                  <span>by <strong>${p.owner}</strong></span> • <span>${p.category}</span>
+                  <span>by <strong>${escapeHtml(p.owner)}</strong></span> • <span>${escapeHtml(p.category)}</span>
                 </div>
               </div>
-              <span class="pill pill-${p.grade.toLowerCase()}">${p.score}/100 (Grade ${p.grade})</span>
+              <span class="pill pill-${escapeHtml(p.grade).toLowerCase()}">${escapeHtml(p.score)}/100 (Grade ${escapeHtml(p.grade)})</span>
             </div>
-            <p class="desc">${p.summary}</p>
+            <p class="desc">${escapeHtml(p.summary)}</p>
             <div class="card-actions">
-              <a href="${p.url}" target="_blank" rel="noopener" class="primary">Live Explorer ↗</a>
-              <a href="${p.repo}" target="_blank" rel="noopener">GitHub ↗</a>
+              <a href="${safeUrl(p.url)}" target="_blank" rel="noopener" class="primary">Live Explorer ↗</a>
+              <a href="${safeUrl(p.repo)}" target="_blank" rel="noopener">GitHub ↗</a>
             </div>
           </div>
         `).join('');
