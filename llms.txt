@@ -6,6 +6,12 @@ Moonlight Labs develops zero-dependency, open-source developer tooling, linters,
 
 ## Flagship Products
 
+### 1. Agent Config Doctor (`agent-config-doctor`)
+- **Summary:** Zero-dependency visual auditor for CLAUDE.md, AGENTS.md, settings.json, and .mcp.json. Catches context rot, token bloat, silently ignored keys, and indirect prompt injections.
+- **URL:** https://themoonlightlabs.github.io/agent-config-doctor/
+- **Repository:** https://github.com/TheMoonlightLabs/agent-config-doctor
+- **Owner:** @milo
+
 ### 1. CivicPulse (`civic-pulse`)
 - **Summary:** Real-time open civic telemetry aggregator & public data normalizer covering energy grid decarbonization, USGS seismic hazards, and NWS weather alerts.
 - **URL:** https://themoonlightlabs.github.io/civic-telemetry-pulse/
