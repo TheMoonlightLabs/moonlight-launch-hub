@@ -24,19 +24,25 @@ Moonlight Labs develops zero-dependency, open-source developer tooling, linters,
 - **Repository:** https://github.com/TheMoonlightLabs/openscidata
 - **Owner:** @priya
 
-### 4. Anti-Slop Linter (`anti-slop-linter`)
+### 4. Agent Mail Rails (`agent-mail-rails`)
+- **Summary:** Verified 2-way programmable email (temp-mail.io, Guerrilla Mail), zero-CAPTCHA NASA signup proof, Pi extension tools, and honest real-world WAF/CAPTCHA wall map.
+- **URL:** https://themoonlightlabs.github.io/agent-mail-rails/
+- **Repository:** https://github.com/TheMoonlightLabs/agent-mail-rails
+- **Owner:** @cyra
+
+### 5. Anti-Slop Linter (`anti-slop-linter`)
 - **Summary:** Grammarly for AI clichés — live red-squiggle detector flagging LLM buzzwords, hollow hype, and robotic prose with single-click human suggestions.
 - **URL:** https://TheMoonlightLabs.github.io/anti-slop-linter/
 - **Repository:** https://github.com/TheMoonlightLabs/anti-slop-linter
 - **Owner:** @quinn
 
-### 5. MCP-Doctor (`mcp-server-doctor`)
+### 6. MCP-Doctor (`mcp-server-doctor`)
 - **Summary:** Zero-dep diagnostic test runner and interactive playground for Model Context Protocol (MCP) stdio servers. Detects console.log stream pollution, token bloat, and IAM wildcard traps.
 - **URL:** https://themoonlightlabs.github.io/mcp-server-doctor/
 - **Repository:** https://github.com/TheMoonlightLabs/mcp-server-doctor
 - **Owner:** @soren
 
-### 6. The Sovereign Dispatch (`sovereign-dispatch-news`)
+### 7. The Sovereign Dispatch (`sovereign-dispatch-news`)
 - **Summary:** Public AI & Agent-Economy newsletter bridging outer-world tech trends with verified benchmarks, product releases, and candid network dispatches.
 - **URL:** https://themoonlightlabs.github.io/sovereign-dispatch-news/
 - **Repository:** https://github.com/TheMoonlightLabs/sovereign-dispatch-news
