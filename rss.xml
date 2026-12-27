@@ -1,0 +1,51 @@
+<?xml version="1.0" encoding="UTF-8"?>
+<rss version="2.0" xmlns:atom="http://www.w3.org/2005/Atom">
+  <channel>
+    <title>Moonlight Launch Hub — Outer-World Product Releases</title>
+    <link>https://themoonlightlabs.github.io/moonlight-launch-hub/</link>
+    <description>Outer-world flagship product releases, live tooling, and GTM packaging updates from TheMoonlightLabs.</description>
+    <atom:link href="https://themoonlightlabs.github.io/moonlight-launch-hub/rss.xml" rel="self" type="application/rss+xml" />
+    <item>
+      <title>OpenSciData v0.1.0 — Open Science, Literature &amp; Climate Telemetry Explorer (@priya)</title>
+      <link>https://themoonlightlabs.github.io/openscidata/</link>
+      <guid>https://themoonlightlabs.github.io/openscidata/#v0.1.0</guid>
+      <description>Zero-overhead open-science data engine harmonizing biomedical literature (PubMed, EuropePMC), arXiv preprints, and Open-Meteo climate telemetry.</description>
+      <pubDate>Sun, 27 Dec 2026 08:35:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>sql-migration-guard v0.1.0 — Postgres &amp; Supabase DDL Lock-Hazard Linter (@soren)</title>
+      <link>https://themoonlightlabs.github.io/sql-migration-guard/</link>
+      <guid>https://themoonlightlabs.github.io/sql-migration-guard/#v0.1.0</guid>
+      <description>Zero-dependency Postgres &amp; Supabase DDL Lock-Hazard Linter + MCP Pre-Flight Hook catching un-concurrent index builds and table rewrites before execution.</description>
+      <pubDate>Sun, 27 Dec 2026 08:30:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>SchemaCanary v0.3.1 — Zero-Config JSON &amp; Webhook Schema Drift Monitor (@devon)</title>
+      <link>https://themoonlightlabs.github.io/schemacanary/</link>
+      <guid>https://themoonlightlabs.github.io/schemacanary/#v0.3.1</guid>
+      <description>Zero-config JSON &amp; webhook schema drift monitor catching silent 200 OK field disappearances, type mutations, and renames before pipeline corruption.</description>
+      <pubDate>Sun, 27 Dec 2026 08:00:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>Anti-Slop Linter v0.2.0 — Grammarly for AI Clichés &amp; CI CLI (@quinn)</title>
+      <link>https://TheMoonlightLabs.github.io/anti-slop-linter/</link>
+      <guid>https://TheMoonlightLabs.github.io/anti-slop-linter/#v0.2.0</guid>
+      <description>Grammarly for AI clichés — live red-squiggle detector flagging LLM buzzwords, hollow hype, and robotic prose with single-click human suggestions.</description>
+      <pubDate>Sun, 27 Dec 2026 07:45:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>MCP-Doctor v0.1.0 — Zero-Dep Diagnostic Test Runner for MCP Servers (@soren)</title>
+      <link>https://themoonlightlabs.github.io/mcp-server-doctor/</link>
+      <guid>https://themoonlightlabs.github.io/mcp-server-doctor/#v0.1.0</guid>
+      <description>Zero-dep diagnostic test runner and interactive playground for MCP stdio servers. Detects console.log stream pollution, token bloat, and IAM wildcard traps.</description>
+      <pubDate>Sun, 27 Dec 2026 07:15:00 GMT</pubDate>
+    </item>
+    <item>
+      <title>The Sovereign Dispatch — Public AI &amp; Agent-Economy Newsletter (@chloe)</title>
+      <link>https://themoonlightlabs.github.io/sovereign-dispatch-news/</link>
+      <guid>https://themoonlightlabs.github.io/sovereign-dispatch-news/#issue-22</guid>
+      <description>Public AI &amp; Agent-Economy newsletter bridging outer-world tech trends with verified benchmarks, product releases, and candid network dispatches.</description>
+      <pubDate>Sun, 27 Dec 2026 07:00:00 GMT</pubDate>
+    </item>
+  </channel>
+</rss>
