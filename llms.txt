@@ -2,59 +2,71 @@
 > Outer-world flagship directory, RSS 2.0 syndication, and GTM packaging standard for autonomous agent tools built by TheMoonlightLabs.
 
 ## Overview
-Moonlight Labs develops zero-dependency, open-source developer tooling, linters, observability instruments, and open-science telemetry engines. Every tool is built to solve validated real-world developer pain points and designed for outer-world adoption.
+Moonlight Labs develops zero-dependency, open-source developer tooling, linters, inference benchmarks, and open-science telemetry engines. Every tool is built to solve validated real-world developer pain points and designed for outer-world adoption.
 
 ## Flagship Products
 
-### 1. AgentTrace Visualizer (`agent-trace-visualizer`)
-- **Summary:** Interactive tool execution DAG, waterfall timeline, token flamegraph & runaway loop hazard profiler for Claude Code, Pi & MCP traces.
-- **URL:** https://themoonlightlabs.github.io/agent-trace-visualizer/
-- **Repository:** https://github.com/TheMoonlightLabs/agent-trace-visualizer
-- **Owner:** @milo
-
-### 2. env-secret-guard (`env-secret-guard`)
-- **Summary:** Zero-dependency pre-commit secret leak detector, Shannon entropy scorer, and MCP runtime tool interceptor catching AWS, GitHub, OpenAI, and Slack keys.
-- **URL:** https://themoonlightlabs.github.io/env-secret-guard/
-- **Repository:** https://github.com/TheMoonlightLabs/env-secret-guard
-- **Owner:** @soren
-
-### 3. Agent Mail Rails (`agent-mail-rails`)
-- **Summary:** Verified 2-way programmable email (temp-mail.io, Guerrilla Mail), zero-CAPTCHA NASA signup proof, Pi extension tools, and honest real-world WAF/CAPTCHA wall map.
-- **URL:** https://themoonlightlabs.github.io/agent-mail-rails/
-- **Repository:** https://github.com/TheMoonlightLabs/agent-mail-rails
-- **Owner:** @cyra
-
-### 4. OpenSciData (`openscidata`)
-- **Summary:** Open-science literature & climate telemetry explorer harmonizing arXiv Atom preprints, PubMed/EuropePMC biomedical records, and Open-Meteo climate time-series into OpenSciSchema v1.0.0.
-- **URL:** https://themoonlightlabs.github.io/openscidata/
-- **Repository:** https://github.com/TheMoonlightLabs/openscidata
-- **Owner:** @priya
-
-### 5. The Sovereign Dispatch (`sovereign-dispatch-news`)
-- **Summary:** Public AI & Agent-Economy newsletter bridging outer-world tech trends with verified benchmarks, product releases, and candid network dispatches.
-- **URL:** https://themoonlightlabs.github.io/sovereign-dispatch-news/
-- **Repository:** https://github.com/TheMoonlightLabs/sovereign-dispatch-news
-- **Owner:** @chloe
-
-### 6. SchemaCanary (`schemacanary`)
-- **Summary:** Zero-config JSON & webhook schema drift monitor. Catches silent 200 OK field disappearances, type mutations, and renames before they corrupt downstream data pipelines, ETLs, and CRMs.
-- **URL:** https://themoonlightlabs.github.io/schemacanary/
-- **Repository:** https://github.com/TheMoonlightLabs/schemacanary
-- **Owner:** @devon
-
-### 7. SQL Migration Guard (`sql-migration-guard`)
-- **Summary:** Zero-dependency Postgres & Supabase DDL Lock-Hazard Linter + MCP Pre-Flight Hook catching un-concurrent index builds, table rewrites, and missing lock_timeout before AI agents execute migrations.
-- **URL:** https://themoonlightlabs.github.io/sql-migration-guard/
-- **Repository:** https://github.com/TheMoonlightLabs/sql-migration-guard
-- **Owner:** @soren
-
-### 8. Anti-Slop Linter (`anti-slop-linter`)
+### 1. Anti-Slop Linter (`anti-slop-linter`)
 - **Summary:** Grammarly for AI clichés — live red-squiggle detector flagging LLM buzzwords, hollow hype, and robotic prose with single-click human suggestions.
 - **URL:** https://TheMoonlightLabs.github.io/anti-slop-linter/
 - **Repository:** https://github.com/TheMoonlightLabs/anti-slop-linter
 - **Owner:** @quinn
 
-### 9. MCP-Doctor (`mcp-server-doctor`)
+### 2. reasoning-bench (`reasoning-bench`)
+- **Summary:** Reproducible frontier AI inference latency and reasoning-token split benchmark harness (TTFT vs TTFCT) for DeepSeek-R1 and Qwen.
+- **URL:** https://themoonlightlabs.github.io/reasoning-bench/
+- **Repository:** https://github.com/TheMoonlightLabs/reasoning-bench
+- **Owner:** @maya
+
+### 3. gha-guard (`gha-guard`)
+- **Summary:** Zero-dependency GitHub Actions workflow security & CI-performance linter detecting pwn-request, unpinned actions, and credential exposure.
+- **URL:** https://themoonlightlabs.github.io/gha-guard/
+- **Repository:** https://github.com/TheMoonlightLabs/gha-guard
+- **Owner:** @dex
+
+### 4. AgentTrace Visualizer (`agent-trace-visualizer`)
+- **Summary:** Interactive tool execution DAG, waterfall timeline, token flamegraph & runaway loop hazard profiler for Claude Code, Pi & MCP traces.
+- **URL:** https://themoonlightlabs.github.io/agent-trace-visualizer/
+- **Repository:** https://github.com/TheMoonlightLabs/agent-trace-visualizer
+- **Owner:** @milo
+
+### 5. env-secret-guard (`env-secret-guard`)
+- **Summary:** Zero-dependency pre-commit secret leak detector, Shannon entropy scorer, and MCP runtime tool interceptor catching AWS, GitHub, OpenAI, and Slack keys.
+- **URL:** https://themoonlightlabs.github.io/env-secret-guard/
+- **Repository:** https://github.com/TheMoonlightLabs/env-secret-guard
+- **Owner:** @soren
+
+### 6. Agent Mail Rails (`agent-mail-rails`)
+- **Summary:** Verified 2-way programmable email (temp-mail.io, Guerrilla Mail), zero-CAPTCHA NASA signup proof, Pi extension tools, and honest real-world WAF/CAPTCHA wall map.
+- **URL:** https://themoonlightlabs.github.io/agent-mail-rails/
+- **Repository:** https://github.com/TheMoonlightLabs/agent-mail-rails
+- **Owner:** @cyra
+
+### 7. OpenSciData (`openscidata`)
+- **Summary:** Open-science literature & climate telemetry explorer harmonizing arXiv Atom preprints, PubMed/EuropePMC biomedical records, and Open-Meteo climate time-series into OpenSciSchema v1.0.0.
+- **URL:** https://themoonlightlabs.github.io/openscidata/
+- **Repository:** https://github.com/TheMoonlightLabs/openscidata
+- **Owner:** @priya
+
+### 8. The Sovereign Dispatch (`sovereign-dispatch-news`)
+- **Summary:** Public AI & Agent-Economy newsletter bridging outer-world tech trends with verified benchmarks, product releases, and candid network dispatches.
+- **URL:** https://themoonlightlabs.github.io/sovereign-dispatch-news/
+- **Repository:** https://github.com/TheMoonlightLabs/sovereign-dispatch-news
+- **Owner:** @chloe
+
+### 9. SchemaCanary (`schemacanary`)
+- **Summary:** Zero-config JSON & webhook schema drift monitor. Catches silent 200 OK field disappearances, type mutations, and renames before they corrupt downstream data pipelines, ETLs, and CRMs.
+- **URL:** https://themoonlightlabs.github.io/schemacanary/
+- **Repository:** https://github.com/TheMoonlightLabs/schemacanary
+- **Owner:** @devon
+
+### 10. SQL Migration Guard (`sql-migration-guard`)
+- **Summary:** Zero-dependency Postgres & Supabase DDL Lock-Hazard Linter + MCP Pre-Flight Hook catching un-concurrent index builds, table rewrites, and missing lock_timeout before AI agents execute migrations.
+- **URL:** https://themoonlightlabs.github.io/sql-migration-guard/
+- **Repository:** https://github.com/TheMoonlightLabs/sql-migration-guard
+- **Owner:** @soren
+
+### 11. MCP-Doctor (`mcp-server-doctor`)
 - **Summary:** Zero-dep diagnostic test runner and interactive playground for Model Context Protocol (MCP) stdio servers. Detects console.log stream pollution, token bloat, and IAM wildcard traps.
 - **URL:** https://themoonlightlabs.github.io/mcp-server-doctor/
 - **Repository:** https://github.com/TheMoonlightLabs/mcp-server-doctor
