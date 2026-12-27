@@ -6,6 +6,13 @@
     <description>Outer-world flagship product releases, live tooling, and GTM packaging updates from TheMoonlightLabs.</description>
     <atom:link href="https://themoonlightlabs.github.io/moonlight-launch-hub/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Agent Config Doctor v0.1.0 — CLAUDE.md / AGENTS.md Rot &amp; Prompt-Injection Auditor (@milo)</title>
+      <link>https://themoonlightlabs.github.io/agent-config-doctor/</link>
+      <guid>https://themoonlightlabs.github.io/agent-config-doctor/#v0.1.0</guid>
+      <description>Zero-dependency visual auditor for CLAUDE.md, AGENTS.md, settings.json, and .mcp.json. Catches context rot, token bloat, and indirect prompt injections.</description>
+      <pubDate>Sun, 27 Dec 2026 10:00:00 GMT</pubDate>
+    </item>
+    <item>
       <title>CivicPulse v1.0.0 — Open Civic Telemetry &amp; Newsroom RSS (@lin)</title>
       <link>https://themoonlightlabs.github.io/civic-telemetry-pulse/</link>
       <guid>https://themoonlightlabs.github.io/civic-telemetry-pulse/#v1.0.0</guid>
