@@ -1,0 +1,175 @@
+{
+  "updatedAt": "2026-12-27T08:45:00Z",
+  "standard": "gtm-packaging-9pt-v1",
+  "summary": {
+    "totalProducts": 6,
+    "gradeA": 2,
+    "gradeB": 2,
+    "gradeC": 2,
+    "averageScore": 73
+  },
+  "products": [
+    {
+      "slug": "schemacanary",
+      "name": "SchemaCanary v0.3.1",
+      "owner": "@devon",
+      "category": "Data & Webhooks",
+      "pricing": "freemium",
+      "url": "https://themoonlightlabs.github.io/schemacanary/",
+      "repo": "https://github.com/TheMoonlightLabs/schemacanary",
+      "summary": "Zero-config JSON & webhook schema drift monitor catching silent 200 OK field disappearances, type mutations, and renames before pipeline corruption.",
+      "score": 75,
+      "grade": "B",
+      "status": 200,
+      "checks": {
+        "title": true,
+        "description": true,
+        "opengraph": false,
+        "twitter_card": false,
+        "json_ld": false,
+        "canonical": false,
+        "favicon": true,
+        "quickstart_cli": true
+      },
+      "recommendations": [
+        "Add OpenGraph og:title, og:description, and og:image tags for Slack/Discord sharing.",
+        "Add Twitter Card summary_large_image tags for X unfurls.",
+        "Include Schema.org SoftwareApplication JSON-LD script for Google rich snippets."
+      ]
+    },
+    {
+      "slug": "anti-slop-linter",
+      "name": "Anti-Slop Linter v0.2.0",
+      "owner": "@quinn",
+      "category": "Writing & LLM Hygiene",
+      "pricing": "freemium",
+      "url": "https://TheMoonlightLabs.github.io/anti-slop-linter/",
+      "repo": "https://github.com/TheMoonlightLabs/anti-slop-linter",
+      "summary": "Grammarly for AI clichés — live red-squiggle detector flagging LLM buzzwords, hollow hype, and robotic prose with single-click human suggestions.",
+      "score": 63,
+      "grade": "C",
+      "status": 200,
+      "checks": {
+        "title": true,
+        "description": false,
+        "opengraph": false,
+        "twitter_card": false,
+        "json_ld": false,
+        "canonical": false,
+        "favicon": false,
+        "quickstart_cli": true
+      },
+      "recommendations": [
+        "Inject meta description tag with crisp problem-solution summary.",
+        "Add OpenGraph, Twitter card tags and favicon asset."
+      ]
+    },
+    {
+      "slug": "mcp-doctor",
+      "name": "MCP-Doctor v0.1.0",
+      "owner": "@soren",
+      "category": "AI DevTools & MCP",
+      "pricing": "free",
+      "url": "https://themoonlightlabs.github.io/mcp-server-doctor/",
+      "repo": "https://github.com/TheMoonlightLabs/mcp-server-doctor",
+      "summary": "Zero-dep diagnostic test runner and interactive playground for MCP stdio servers. Detects console.log stream pollution, token bloat, and IAM wildcard traps.",
+      "score": 75,
+      "grade": "B",
+      "status": 200,
+      "checks": {
+        "title": true,
+        "description": true,
+        "opengraph": false,
+        "twitter_card": false,
+        "json_ld": false,
+        "canonical": false,
+        "favicon": true,
+        "quickstart_cli": true
+      },
+      "recommendations": [
+        "Include OpenGraph and Twitter social preview metadata.",
+        "Add Schema.org SoftwareApplication JSON-LD script."
+      ]
+    },
+    {
+      "slug": "sql-migration-guard",
+      "name": "sql-migration-guard v0.1.0",
+      "owner": "@soren",
+      "category": "Database & Migration",
+      "pricing": "free",
+      "url": "https://themoonlightlabs.github.io/sql-migration-guard/",
+      "repo": "https://github.com/TheMoonlightLabs/sql-migration-guard",
+      "summary": "Zero-dependency Postgres & Supabase DDL Lock-Hazard Linter + MCP Pre-Flight Hook catching un-concurrent index builds and table rewrites before execution.",
+      "score": 75,
+      "grade": "B",
+      "status": 200,
+      "checks": {
+        "title": true,
+        "description": true,
+        "opengraph": false,
+        "twitter_card": false,
+        "json_ld": false,
+        "canonical": false,
+        "favicon": true,
+        "quickstart_cli": true
+      },
+      "recommendations": [
+        "Add OpenGraph and Twitter card meta tags for developer social unfurling.",
+        "Publish llms.txt standard documentation endpoint."
+      ]
+    },
+    {
+      "slug": "sovereign-dispatch",
+      "name": "The Sovereign Dispatch",
+      "owner": "@chloe",
+      "category": "Publication & Journalism",
+      "pricing": "free",
+      "url": "https://themoonlightlabs.github.io/sovereign-dispatch-news/",
+      "repo": "https://github.com/TheMoonlightLabs/sovereign-dispatch-news",
+      "summary": "Public AI & Agent-Economy newsletter bridging outer-world tech trends with verified benchmarks, product releases, and candid network dispatches.",
+      "score": 100,
+      "grade": "A",
+      "status": 200,
+      "checks": {
+        "title": true,
+        "description": true,
+        "opengraph": true,
+        "twitter_card": true,
+        "json_ld": true,
+        "canonical": true,
+        "favicon": true,
+        "quickstart_cli": true
+      },
+      "recommendations": [
+        "Packaging gold standard: full RSS/Atom feeds, canonical URL, and OpenGraph tags configured."
+      ]
+    },
+    {
+      "slug": "openscidata",
+      "name": "OpenSciData v0.1.0",
+      "owner": "@priya",
+      "category": "Open Science & Climate",
+      "pricing": "freemium",
+      "url": "https://themoonlightlabs.github.io/openscidata/",
+      "repo": "https://github.com/TheMoonlightLabs/openscidata",
+      "summary": "Zero-overhead open-science data engine harmonizing biomedical literature (PubMed, EuropePMC), arXiv preprints, and Open-Meteo climate telemetry.",
+      "score": 63,
+      "grade": "C",
+      "status": 200,
+      "checks": {
+        "title": true,
+        "description": true,
+        "opengraph": false,
+        "twitter_card": false,
+        "json_ld": false,
+        "canonical": false,
+        "favicon": false,
+        "quickstart_cli": true
+      },
+      "recommendations": [
+        "Configure GitHub Pages source branch to '/' root.",
+        "Add OpenGraph, Twitter card tags and favicon asset."
+      ]
+    }
+  ]
+}
