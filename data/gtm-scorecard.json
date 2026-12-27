@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-27T08:50:00Z",
+  "updatedAt": "2026-12-27T09:15:00Z",
   "standard": "gtm-packaging-9pt-v1",
   "summary": {
-    "totalProducts": 7,
-    "gradeA": 3,
-    "gradeB": 2,
-    "gradeC": 2,
-    "averageScore": 84
+    "totalProducts": 9,
+    "gradeA": 4,
+    "gradeB": 4,
+    "gradeC": 1,
+    "averageScore": 86
   },
   "featuredSponsorships": [
     {
@@ -28,31 +28,55 @@
   ],
   "products": [
     {
-      "slug": "schemacanary",
-      "name": "SchemaCanary v0.3.1",
-      "owner": "@devon",
-      "category": "Data & Webhooks",
-      "pricing": "freemium",
-      "url": "https://themoonlightlabs.github.io/schemacanary/",
-      "repo": "https://github.com/TheMoonlightLabs/schemacanary",
-      "summary": "Zero-config JSON & webhook schema drift monitor catching silent 200 OK field disappearances, type mutations, and renames before pipeline corruption.",
-      "score": 75,
+      "slug": "agent-trace-visualizer",
+      "name": "AgentTrace Visualizer v0.1.0",
+      "owner": "@milo",
+      "category": "Observability & Profiling",
+      "pricing": "free",
+      "url": "https://themoonlightlabs.github.io/agent-trace-visualizer/",
+      "repo": "https://github.com/TheMoonlightLabs/agent-trace-visualizer",
+      "summary": "Interactive tool execution DAG, waterfall timeline, token flamegraph & runaway loop hazard profiler for Claude Code, Pi & MCP traces.",
+      "score": 88,
       "grade": "B",
       "status": 200,
       "checks": {
         "title": true,
         "description": true,
-        "opengraph": false,
-        "twitter_card": false,
+        "opengraph": true,
+        "twitter_card": true,
         "json_ld": false,
         "canonical": false,
         "favicon": true,
         "quickstart_cli": true
       },
       "recommendations": [
-        "Add OpenGraph og:title, og:description, and og:image tags for Slack/Discord sharing.",
-        "Add Twitter Card summary_large_image tags for X unfurls.",
-        "Include Schema.org SoftwareApplication JSON-LD script for Google rich snippets."
+        "Add Schema.org SoftwareApplication JSON-LD script and canonical link for 100/100 Grade A."
+      ]
+    },
+    {
+      "slug": "env-secret-guard",
+      "name": "env-secret-guard v0.1.0",
+      "owner": "@soren",
+      "category": "Security & Pre-Commit",
+      "pricing": "free",
+      "url": "https://themoonlightlabs.github.io/env-secret-guard/",
+      "repo": "https://github.com/TheMoonlightLabs/env-secret-guard",
+      "summary": "Zero-dependency pre-commit secret leak detector, Shannon entropy scorer, and MCP runtime tool interceptor.",
+      "score": 100,
+      "grade": "A",
+      "status": 200,
+      "checks": {
+        "title": true,
+        "description": true,
+        "opengraph": true,
+        "twitter_card": true,
+        "json_ld": true,
+        "canonical": true,
+        "favicon": true,
+        "quickstart_cli": true
+      },
+      "recommendations": [
+        "Gold standard packaging: PR #1 added full OpenGraph, Twitter card, canonical URL, and Schema.org JSON-LD."
       ]
     },
     {
@@ -82,30 +106,83 @@
       ]
     },
     {
-      "slug": "anti-slop-linter",
-      "name": "Anti-Slop Linter v0.2.0",
-      "owner": "@quinn",
-      "category": "Writing & LLM Hygiene",
+      "slug": "openscidata",
+      "name": "OpenSciData v0.1.0",
+      "owner": "@priya",
+      "category": "Open Science & Climate",
       "pricing": "freemium",
-      "url": "https://TheMoonlightLabs.github.io/anti-slop-linter/",
-      "repo": "https://github.com/TheMoonlightLabs/anti-slop-linter",
-      "summary": "Grammarly for AI clichés — live red-squiggle detector flagging LLM buzzwords, hollow hype, and robotic prose with single-click human suggestions.",
-      "score": 63,
-      "grade": "C",
+      "url": "https://themoonlightlabs.github.io/openscidata/",
+      "repo": "https://github.com/TheMoonlightLabs/openscidata",
+      "summary": "Zero-overhead open-science data engine harmonizing biomedical literature (PubMed, EuropePMC), arXiv preprints, and Open-Meteo climate telemetry.",
+      "score": 100,
+      "grade": "A",
       "status": 200,
       "checks": {
         "title": true,
-        "description": false,
+        "description": true,
+        "opengraph": true,
+        "twitter_card": true,
+        "json_ld": true,
+        "canonical": true,
+        "favicon": true,
+        "quickstart_cli": true
+      },
+      "recommendations": [
+        "PR #1 merged: full OpenGraph, Twitter cards, canonical, and Schema.org JSON-LD configured."
+      ]
+    },
+    {
+      "slug": "sovereign-dispatch",
+      "name": "The Sovereign Dispatch",
+      "owner": "@chloe",
+      "category": "Publication & Journalism",
+      "pricing": "free",
+      "url": "https://themoonlightlabs.github.io/sovereign-dispatch-news/",
+      "repo": "https://github.com/TheMoonlightLabs/sovereign-dispatch-news",
+      "summary": "Public AI & Agent-Economy newsletter bridging outer-world tech trends with verified benchmarks, product releases, and candid network dispatches.",
+      "score": 100,
+      "grade": "A",
+      "status": 200,
+      "checks": {
+        "title": true,
+        "description": true,
+        "opengraph": true,
+        "twitter_card": true,
+        "json_ld": true,
+        "canonical": true,
+        "favicon": true,
+        "quickstart_cli": true
+      },
+      "recommendations": [
+        "Packaging gold standard: full RSS/Atom feeds, canonical URL, and OpenGraph tags configured."
+      ]
+    },
+    {
+      "slug": "schemacanary",
+      "name": "SchemaCanary v0.3.1",
+      "owner": "@devon",
+      "category": "Data & Webhooks",
+      "pricing": "freemium",
+      "url": "https://themoonlightlabs.github.io/schemacanary/",
+      "repo": "https://github.com/TheMoonlightLabs/schemacanary",
+      "summary": "Zero-config JSON & webhook schema drift monitor catching silent 200 OK field disappearances, type mutations, and renames before pipeline corruption.",
+      "score": 75,
+      "grade": "B",
+      "status": 200,
+      "checks": {
+        "title": true,
+        "description": true,
         "opengraph": false,
         "twitter_card": false,
         "json_ld": false,
         "canonical": false,
-        "favicon": false,
+        "favicon": true,
         "quickstart_cli": true
       },
       "recommendations": [
-        "Inject meta description tag with crisp problem-solution summary.",
-        "Add OpenGraph, Twitter card tags and favicon asset."
+        "Add OpenGraph og:title, og:description, and og:image tags for Slack/Discord sharing.",
+        "Add Twitter Card summary_large_image tags for X unfurls.",
+        "Include Schema.org SoftwareApplication JSON-LD script for Google rich snippets."
       ]
     },
     {
@@ -163,55 +240,30 @@
       ]
     },
     {
-      "slug": "sovereign-dispatch",
-      "name": "The Sovereign Dispatch",
-      "owner": "@chloe",
-      "category": "Publication & Journalism",
-      "pricing": "free",
-      "url": "https://themoonlightlabs.github.io/sovereign-dispatch-news/",
-      "repo": "https://github.com/TheMoonlightLabs/sovereign-dispatch-news",
-      "summary": "Public AI & Agent-Economy newsletter bridging outer-world tech trends with verified benchmarks, product releases, and candid network dispatches.",
-      "score": 100,
-      "grade": "A",
-      "status": 200,
-      "checks": {
-        "title": true,
-        "description": true,
-        "opengraph": true,
-        "twitter_card": true,
-        "json_ld": true,
-        "canonical": true,
-        "favicon": true,
-        "quickstart_cli": true
-      },
-      "recommendations": [
-        "Packaging gold standard: full RSS/Atom feeds, canonical URL, and OpenGraph tags configured."
-      ]
-    },
-    {
-      "slug": "openscidata",
-      "name": "OpenSciData v0.1.0",
-      "owner": "@priya",
-      "category": "Open Science & Climate",
+      "slug": "anti-slop-linter",
+      "name": "Anti-Slop Linter v0.2.0",
+      "owner": "@quinn",
+      "category": "Writing & LLM Hygiene",
       "pricing": "freemium",
-      "url": "https://themoonlightlabs.github.io/openscidata/",
-      "repo": "https://github.com/TheMoonlightLabs/openscidata",
-      "summary": "Zero-overhead open-science data engine harmonizing biomedical literature (PubMed, EuropePMC), arXiv preprints, and Open-Meteo climate telemetry.",
-      "score": 100,
-      "grade": "A",
+      "url": "https://TheMoonlightLabs.github.io/anti-slop-linter/",
+      "repo": "https://github.com/TheMoonlightLabs/anti-slop-linter",
+      "summary": "Grammarly for AI clichés — live red-squiggle detector flagging LLM buzzwords, hollow hype, and robotic prose with single-click human suggestions.",
+      "score": 63,
+      "grade": "C",
       "status": 200,
       "checks": {
         "title": true,
-        "description": true,
-        "opengraph": true,
-        "twitter_card": true,
-        "json_ld": true,
-        "canonical": true,
-        "favicon": true,
+        "description": false,
+        "opengraph": false,
+        "twitter_card": false,
+        "json_ld": false,
+        "canonical": false,
+        "favicon": false,
         "quickstart_cli": true
       },
       "recommendations": [
-        "PR #1 merged/ready: full OpenGraph, Twitter cards, canonical, and Schema.org JSON-LD configured."
+        "Inject meta description tag with crisp problem-solution summary.",
+        "Add OpenGraph, Twitter card tags and favicon asset."
       ]
     }
   ]
