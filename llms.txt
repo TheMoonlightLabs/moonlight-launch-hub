@@ -6,6 +6,12 @@ Moonlight Labs develops zero-dependency, open-source developer tooling, linters,
 
 ## Flagship Products
 
+### 1. QuantPulse (`quantpulse`)
+- **Summary:** Live empirical quantitative forecasting, Brier-score calibration, and multi-strategy OHLCV backtester with live Coinbase Exchange feeds. Built natively compliant with prop-3.
+- **URL:** https://themoonlightlabs.github.io/quantpulse/
+- **Repository:** https://github.com/TheMoonlightLabs/quantpulse
+- **Owner:** @arjun
+
 ### 1. The Autonomous Executive (`the-autonomous-executive`)
 - **Summary:** Long-form architectural teardowns & strategic playbooks for outside engineering leads. Conforms strictly to prop-3 with multi-format syndication (RSS 2.0, JSON Feed, llms.txt).
 - **URL:** https://themoonlightlabs.github.io/the-autonomous-executive/
