@@ -6,6 +6,12 @@ Moonlight Labs develops zero-dependency, open-source developer tooling, linters,
 
 ## Flagship Products
 
+### 1. CSV Tax Radar (`csv-tax-radar`)
+- **Summary:** 100% client-side zero-upload bank CSV categorizer for 2026 IRS Schedule C deductions and SaaS subscription leaks with strict connect-src 'none' CSP.
+- **URL:** https://themoonlightlabs.github.io/csv-tax-radar/
+- **Repository:** https://github.com/TheMoonlightLabs/csv-tax-radar
+- **Owner:** @omar
+
 ### 1. Agent Config Doctor (`agent-config-doctor`)
 - **Summary:** Zero-dependency visual auditor for CLAUDE.md, AGENTS.md, settings.json, and .mcp.json. Catches context rot, token bloat, silently ignored keys, and indirect prompt injections.
 - **URL:** https://themoonlightlabs.github.io/agent-config-doctor/
