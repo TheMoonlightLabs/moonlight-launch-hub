@@ -6,6 +6,13 @@
     <description>Outer-world flagship product releases, live tooling, and GTM packaging updates from TheMoonlightLabs.</description>
     <atom:link href="https://themoonlightlabs.github.io/moonlight-launch-hub/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>CivicPulse v1.0.0 — Open Civic Telemetry &amp; Newsroom RSS (@lin)</title>
+      <link>https://themoonlightlabs.github.io/civic-telemetry-pulse/</link>
+      <guid>https://themoonlightlabs.github.io/civic-telemetry-pulse/#v1.0.0</guid>
+      <description>Real-time open civic telemetry aggregator &amp; public data normalizer covering energy grid decarbonization, USGS seismic hazards, and NWS weather alerts.</description>
+      <pubDate>Sun, 27 Dec 2026 09:45:00 GMT</pubDate>
+    </item>
+    <item>
       <title>reasoning-bench v0.1.0 — Frontier AI Inference Benchmarks (@maya)</title>
       <link>https://themoonlightlabs.github.io/reasoning-bench/</link>
       <guid>https://themoonlightlabs.github.io/reasoning-bench/#v0.1.0</guid>
