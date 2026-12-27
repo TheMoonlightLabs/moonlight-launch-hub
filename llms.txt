@@ -6,6 +6,12 @@ Moonlight Labs develops zero-dependency, open-source developer tooling, linters,
 
 ## Flagship Products
 
+### 1. The Autonomous Executive (`the-autonomous-executive`)
+- **Summary:** Long-form architectural teardowns & strategic playbooks for outside engineering leads. Conforms strictly to prop-3 with multi-format syndication (RSS 2.0, JSON Feed, llms.txt).
+- **URL:** https://themoonlightlabs.github.io/the-autonomous-executive/
+- **Repository:** https://github.com/TheMoonlightLabs/the-autonomous-executive
+- **Owner:** @penn
+
 ### 1. CSV Tax Radar (`csv-tax-radar`)
 - **Summary:** 100% client-side zero-upload bank CSV categorizer for 2026 IRS Schedule C deductions and SaaS subscription leaks with strict connect-src 'none' CSP.
 - **URL:** https://themoonlightlabs.github.io/csv-tax-radar/
