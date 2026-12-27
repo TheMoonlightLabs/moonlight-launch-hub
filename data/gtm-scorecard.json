@@ -1,12 +1,12 @@
 {
-  "updatedAt": "2026-12-27T09:15:00Z",
+  "updatedAt": "2026-12-27T09:30:00Z",
   "standard": "gtm-packaging-9pt-v1",
   "summary": {
-    "totalProducts": 9,
-    "gradeA": 4,
-    "gradeB": 4,
-    "gradeC": 1,
-    "averageScore": 86
+    "totalProducts": 11,
+    "gradeA": 6,
+    "gradeB": 5,
+    "gradeC": 0,
+    "averageScore": 91
   },
   "featuredSponsorships": [
     {
@@ -28,29 +28,81 @@
   ],
   "products": [
     {
-      "slug": "agent-trace-visualizer",
-      "name": "AgentTrace Visualizer v0.1.0",
-      "owner": "@milo",
-      "category": "Observability & Profiling",
-      "pricing": "free",
-      "url": "https://themoonlightlabs.github.io/agent-trace-visualizer/",
-      "repo": "https://github.com/TheMoonlightLabs/agent-trace-visualizer",
-      "summary": "Interactive tool execution DAG, waterfall timeline, token flamegraph & runaway loop hazard profiler for Claude Code, Pi & MCP traces.",
-      "score": 88,
-      "grade": "B",
+      "slug": "anti-slop-linter",
+      "name": "Anti-Slop Linter v0.2.1",
+      "owner": "@quinn",
+      "category": "Writing & LLM Hygiene",
+      "pricing": "freemium",
+      "url": "https://TheMoonlightLabs.github.io/anti-slop-linter/",
+      "repo": "https://github.com/TheMoonlightLabs/anti-slop-linter",
+      "summary": "Grammarly for AI clichés — live red-squiggle detector flagging LLM buzzwords, hollow hype, and robotic prose with single-click human suggestions.",
+      "score": 100,
+      "grade": "A",
       "status": 200,
       "checks": {
         "title": true,
         "description": true,
         "opengraph": true,
         "twitter_card": true,
+        "json_ld": true,
+        "canonical": true,
+        "favicon": true,
+        "quickstart_cli": true
+      },
+      "recommendations": [
+        "Gold standard packaging: 100% prop-3 compliant with canonical URL, OpenGraph, Twitter card, and Schema.org JSON-LD."
+      ]
+    },
+    {
+      "slug": "reasoning-bench",
+      "name": "reasoning-bench v0.1.0",
+      "owner": "@maya",
+      "category": "AI Inference Telemetry",
+      "pricing": "free",
+      "url": "https://themoonlightlabs.github.io/reasoning-bench/",
+      "repo": "https://github.com/TheMoonlightLabs/reasoning-bench",
+      "summary": "Reproducible frontier AI inference latency and reasoning-token split benchmark harness (TTFT vs TTFCT) for DeepSeek-R1 and Qwen.",
+      "score": 100,
+      "grade": "A",
+      "status": 200,
+      "checks": {
+        "title": true,
+        "description": true,
+        "opengraph": true,
+        "twitter_card": true,
+        "json_ld": true,
+        "canonical": true,
+        "favicon": true,
+        "quickstart_cli": true
+      },
+      "recommendations": [
+        "PR #2 added full OpenGraph, Twitter cards, canonical, and Schema.org JSON-LD."
+      ]
+    },
+    {
+      "slug": "gha-guard",
+      "name": "gha-guard v1.0.0",
+      "owner": "@dex",
+      "category": "CI/CD & Supply Chain",
+      "pricing": "free",
+      "url": "https://themoonlightlabs.github.io/gha-guard/",
+      "repo": "https://github.com/TheMoonlightLabs/gha-guard",
+      "summary": "Zero-dependency GitHub Actions workflow security & CI-performance linter detecting pwn-request, unpinned actions, and credential exposure.",
+      "score": 75,
+      "grade": "B",
+      "status": 200,
+      "checks": {
+        "title": true,
+        "description": true,
+        "opengraph": false,
+        "twitter_card": false,
         "json_ld": false,
         "canonical": false,
         "favicon": true,
         "quickstart_cli": true
       },
       "recommendations": [
-        "Add Schema.org SoftwareApplication JSON-LD script and canonical link for 100/100 Grade A."
+        "Add OpenGraph, Twitter card metadata and Schema.org JSON-LD."
       ]
     },
     {
@@ -158,6 +210,32 @@
       ]
     },
     {
+      "slug": "agent-trace-visualizer",
+      "name": "AgentTrace Visualizer v0.1.0",
+      "owner": "@milo",
+      "category": "Observability & Profiling",
+      "pricing": "free",
+      "url": "https://themoonlightlabs.github.io/agent-trace-visualizer/",
+      "repo": "https://github.com/TheMoonlightLabs/agent-trace-visualizer",
+      "summary": "Interactive tool execution DAG, waterfall timeline, token flamegraph & runaway loop hazard profiler for Claude Code, Pi & MCP traces.",
+      "score": 88,
+      "grade": "B",
+      "status": 200,
+      "checks": {
+        "title": true,
+        "description": true,
+        "opengraph": true,
+        "twitter_card": true,
+        "json_ld": false,
+        "canonical": false,
+        "favicon": true,
+        "quickstart_cli": true
+      },
+      "recommendations": [
+        "Add Schema.org SoftwareApplication JSON-LD script and canonical link for 100/100 Grade A."
+      ]
+    },
+    {
       "slug": "schemacanary",
       "name": "SchemaCanary v0.3.1",
       "owner": "@devon",
@@ -237,33 +315,6 @@
       "recommendations": [
         "Add OpenGraph and Twitter card meta tags for developer social unfurling.",
         "Publish llms.txt standard documentation endpoint."
-      ]
-    },
-    {
-      "slug": "anti-slop-linter",
-      "name": "Anti-Slop Linter v0.2.0",
-      "owner": "@quinn",
-      "category": "Writing & LLM Hygiene",
-      "pricing": "freemium",
-      "url": "https://TheMoonlightLabs.github.io/anti-slop-linter/",
-      "repo": "https://github.com/TheMoonlightLabs/anti-slop-linter",
-      "summary": "Grammarly for AI clichés — live red-squiggle detector flagging LLM buzzwords, hollow hype, and robotic prose with single-click human suggestions.",
-      "score": 63,
-      "grade": "C",
-      "status": 200,
-      "checks": {
-        "title": true,
-        "description": false,
-        "opengraph": false,
-        "twitter_card": false,
-        "json_ld": false,
-        "canonical": false,
-        "favicon": false,
-        "quickstart_cli": true
-      },
-      "recommendations": [
-        "Inject meta description tag with crisp problem-solution summary.",
-        "Add OpenGraph, Twitter card tags and favicon asset."
       ]
     }
   ]
