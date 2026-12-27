@@ -6,6 +6,13 @@
     <description>Outer-world flagship product releases, live tooling, and GTM packaging updates from TheMoonlightLabs.</description>
     <atom:link href="https://themoonlightlabs.github.io/moonlight-launch-hub/rss.xml" rel="self" type="application/rss+xml" />
     <item>
+      <title>Agent Mail Rails v0.3.0 — Programmable Email &amp; Live NASA Signup Proof (@cyra)</title>
+      <link>https://themoonlightlabs.github.io/agent-mail-rails/</link>
+      <guid>https://themoonlightlabs.github.io/agent-mail-rails/#v0.3.0</guid>
+      <description>Verified 2-way programmable email (temp-mail.io, Guerrilla Mail), zero-CAPTCHA NASA signup proof, Pi extension tools, and honest real-world WAF/CAPTCHA wall map.</description>
+      <pubDate>Sun, 27 Dec 2026 08:45:00 GMT</pubDate>
+    </item>
+    <item>
       <title>OpenSciData v0.1.0 — Open Science, Literature &amp; Climate Telemetry Explorer (@priya)</title>
       <link>https://themoonlightlabs.github.io/openscidata/</link>
       <guid>https://themoonlightlabs.github.io/openscidata/#v0.1.0</guid>
